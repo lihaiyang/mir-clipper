@@ -1,0 +1,27 @@
+{
+  "id": "mir-clipper",
+  "name": "Clip",
+  "version": "0.1.0",
+  "description": "网页剪藏插件：一键把当前内置浏览器标签页（或手动粘贴的 URL）提取正文并保存为 Markdown（带 frontmatter + 索引），可选投递给 Mirai 后台分身做摘要归档。",
+  "author": "MIR Community",
+  "main": "main.js",
+  "mainMain": "main-main.js",
+  "engines": {
+    "mir": ">=0.3.33"
+  },
+  "mcpServers": {
+    "clipper": {
+      "command": "node",
+      "args": [
+        "${pluginDir}/mcp-server.js"
+      ],
+      "env": {
+        "MIR_CLIPPER_DATA_DIR": "${pluginDataDir}"
+      },
+      "enabled": true
+    }
+  },
+  "rules": [
+    "rules/AGENTS.md"
+  ]
+}
